@@ -1,0 +1,7 @@
+{
+  "name": "Las Habilidades Perdidas de la Independencia",
+  "description": "Guía definitiva de 200 habilidades de vida y autosuficiencia para el hogar y la familia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
